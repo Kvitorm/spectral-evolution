@@ -1,0 +1,472 @@
+Article topic	Article location	Lean declaration	Source	First line	Function
+Joint additivity and the input test	1.2 p. 2, 3.1 p. 6, 3.4 p. 8, §4 proof of 1.2 p. 10	P2A.AvoidanceUpper.bins	src/P2A/AvoidanceUpper.lean	394	primary
+Joint additivity and the input test	1.2 p. 2, 3.1 p. 6, 3.4 p. 8, §4 proof of 1.2 p. 10	P2A.AvoidanceUpper.containment	src/P2A/AvoidanceUpper.lean	265	primary
+Joint additivity and the input test	1.2 p. 2, 3.1 p. 6, 3.4 p. 8, §4 proof of 1.2 p. 10	P2A.AvoidanceUpper.exception_rate	src/P2A/AvoidanceUpper.lean	371	primary
+Joint additivity and the input test	1.2 p. 2, 3.1 p. 6, 3.4 p. 8, §4 proof of 1.2 p. 10	P2A.BinTransfer.bins_iff_stats	src/P2A/BinTransfer.lean	235	primary
+Joint additivity and the input test	1.2 p. 2, 3.1 p. 6, 3.4 p. 8, §4 proof of 1.2 p. 10	P2A.Defect.centered_bound	src/P2A/Defect.lean	112	primary
+Joint additivity and the input test	1.2 p. 2, 3.1 p. 6, 3.4 p. 8, §4 proof of 1.2 p. 10	P2A.Defect.defect_bounds	src/P2A/Defect.lean	100	primary
+Joint additivity and the input test	1.2 p. 2, 3.1 p. 6, 3.4 p. 8, §4 proof of 1.2 p. 10	P2A.FinalAssembly.jointOrbit	src/P2A/FinalAssembly.lean	22	primary
+Joint additivity and the input test	1.2 p. 2, 3.1 p. 6, 3.4 p. 8, §4 proof of 1.2 p. 10	P2A.JointAssembly.avoid_bins	src/P2A/JointAssembly.lean	98	primary
+Joint additivity and the input test	1.2 p. 2, 3.1 p. 6, 3.4 p. 8, §4 proof of 1.2 p. 10	P2A.JointAssembly.bins_joint	src/P2A/JointAssembly.lean	124	primary
+Joint additivity and the input test	1.2 p. 2, 3.1 p. 6, 3.4 p. 8, §4 proof of 1.2 p. 10	P2A.JointAssembly.depth_one	src/P2A/JointAssembly.lean	138	primary
+Joint additivity and the input test	1.2 p. 2, 3.1 p. 6, 3.4 p. 8, §4 proof of 1.2 p. 10	P2A.JointAssembly.joint	src/P2A/JointAssembly.lean	128	primary
+Joint additivity and the input test	1.2 p. 2, 3.1 p. 6, 3.4 p. 8, §4 proof of 1.2 p. 10	P2A.JointAssembly.joint_iff_small	src/P2A/JointAssembly.lean	88	primary
+Joint additivity and the input test	1.2 p. 2, 3.1 p. 6, 3.4 p. 8, §4 proof of 1.2 p. 10	P2A.JointAssembly.not_avoid_iff	src/P2A/JointAssembly.lean	21	primary
+Joint additivity and the input test	1.2 p. 2, 3.1 p. 6, 3.4 p. 8, §4 proof of 1.2 p. 10	P2A.JointAssembly.signed_lower	src/P2A/JointAssembly.lean	45	primary
+Joint additivity and the input test	1.2 p. 2, 3.1 p. 6, 3.4 p. 8, §4 proof of 1.2 p. 10	P2A.JointAssembly.small_avoids	src/P2A/JointAssembly.lean	82	primary
+Joint additivity and the input test	1.2 p. 2, 3.1 p. 6, 3.4 p. 8, §4 proof of 1.2 p. 10	P2A.JointAssembly.statistics	src/P2A/JointAssembly.lean	148	primary
+Joint additivity and the input test	1.2 p. 2, 3.1 p. 6, 3.4 p. 8, §4 proof of 1.2 p. 10	P2A.JointTransfer.eventual_zero	src/P2A/JointTransfer.lean	229	primary
+Joint additivity and the input test	1.2 p. 2, 3.1 p. 6, 3.4 p. 8, §4 proof of 1.2 p. 10	P2A.JointTransfer.exponential_iff	src/P2A/JointTransfer.lean	179	primary
+Joint additivity and the input test	1.2 p. 2, 3.1 p. 6, 3.4 p. 8, §4 proof of 1.2 p. 10	P2A.JointTransfer.joint_iff	src/P2A/JointTransfer.lean	145	primary
+Joint additivity and the input test	1.2 p. 2, 3.1 p. 6, 3.4 p. 8, §4 proof of 1.2 p. 10	P2A.JointTransfer.ring_joint	src/P2A/JointTransfer.lean	253	primary
+Joint additivity and the input test	1.2 p. 2, 3.1 p. 6, 3.4 p. 8, §4 proof of 1.2 p. 10	P2A.JointTransfer.uniform_iff	src/P2A/JointTransfer.lean	198	primary
+Joint additivity and the input test	1.2 p. 2, 3.1 p. 6, 3.4 p. 8, §4 proof of 1.2 p. 10	P2A.RingReturnLower.common_count	src/P2A/RingReturnLower.lean	282	primary
+Joint additivity and the input test	1.2 p. 2, 3.1 p. 6, 3.4 p. 8, §4 proof of 1.2 p. 10	P2A.RingReturnLower.exception_lower	src/P2A/RingReturnLower.lean	498	primary
+Joint additivity and the input test	1.2 p. 2, 3.1 p. 6, 3.4 p. 8, §4 proof of 1.2 p. 10	P2A.RingReturnLower.indexed_count	src/P2A/RingReturnLower.lean	494	primary
+Joint additivity and the input test	1.2 p. 2, 3.1 p. 6, 3.4 p. 8, §4 proof of 1.2 p. 10	P2A.RingReturnLower.return_lower	src/P2A/RingReturnLower.lean	535	primary
+Joint additivity and the input test	1.2 p. 2, 3.1 p. 6, 3.4 p. 8, §4 proof of 1.2 p. 10	P2A.RingReturnLower.trace_lower	src/P2A/RingReturnLower.lean	175	primary
+Joint additivity and the input test	1.2 p. 2, 3.1 p. 6, 3.4 p. 8, §4 proof of 1.2 p. 10	P2A.SynchronousLabels.closed_intersection	src/P2A/SynchronousLabels.lean	185	primary
+Joint additivity and the input test	1.2 p. 2, 3.1 p. 6, 3.4 p. 8, §4 proof of 1.2 p. 10	P2A.SynchronousLabels.cyclic_radius	src/P2A/SynchronousLabels.lean	160	primary
+Joint additivity and the input test	1.2 p. 2, 3.1 p. 6, 3.4 p. 8, §4 proof of 1.2 p. 10	P2A.SynchronousLabels.large_multiples	src/P2A/SynchronousLabels.lean	227	primary
+Joint additivity and the input test	1.2 p. 2, 3.1 p. 6, 3.4 p. 8, §4 proof of 1.2 p. 10	ScanClient.first	client/Client.lean	12	client
+Counting distinct shifts	1.2 p. 2, §4 proof of 1.2 p. 10, §4 finite comparison p. 10	P2A.FinalAssembly.jointOrbit	src/P2A/FinalAssembly.lean	22	primary
+Counting distinct shifts	1.2 p. 2, §4 proof of 1.2 p. 10, §4 finite comparison p. 10	P2A.JointOrbit.finite_joint	src/P2A/JointOrbit.lean	48	primary
+Counting distinct shifts	1.2 p. 2, §4 proof of 1.2 p. 10, §4 finite comparison p. 10	P2A.JointOrbit.orbit	src/P2A/JointOrbit.lean	32	primary
+Counting distinct shifts	1.2 p. 2, §4 proof of 1.2 p. 10, §4 finite comparison p. 10	P2A.JointOrbit.unique_index	src/P2A/JointOrbit.lean	40	primary
+Counting distinct shifts	1.2 p. 2, §4 proof of 1.2 p. 10, §4 finite comparison p. 10	P2A.LanguageDecision.bounded_test	src/P2A/LanguageDecision.lean	207	primary
+Counting distinct shifts	1.2 p. 2, §4 proof of 1.2 p. 10, §4 finite comparison p. 10	P2A.LanguageDecision.count_eq	src/P2A/LanguageDecision.lean	304	primary
+Counting distinct shifts	1.2 p. 2, §4 proof of 1.2 p. 10, §4 finite comparison p. 10	P2A.LanguageDecision.generations_iff	src/P2A/LanguageDecision.lean	369	primary
+Counting distinct shifts	1.2 p. 2, §4 proof of 1.2 p. 10, §4 finite comparison p. 10	P2A.LanguageDecision.orbit_client	src/P2A/LanguageDecision.lean	390	primary
+Counting distinct shifts	1.2 p. 2, §4 proof of 1.2 p. 10, §4 finite comparison p. 10	P2A.LanguageDecision.shift_iff	src/P2A/LanguageDecision.lean	264	primary
+Counting distinct shifts	1.2 p. 2, §4 proof of 1.2 p. 10, §4 finite comparison p. 10	P2A.LanguagePresentation.finite_test	src/P2A/LanguagePresentation.lean	16	primary
+Counting distinct shifts	1.2 p. 2, §4 proof of 1.2 p. 10, §4 finite comparison p. 10	P2A.OrbitAssembly.count	src/P2A/OrbitAssembly.lean	104	primary
+Counting distinct shifts	1.2 p. 2, §4 proof of 1.2 p. 10, §4 finite comparison p. 10	P2A.OrbitAssembly.decide_joint	src/P2A/OrbitAssembly.lean	194	primary
+Counting distinct shifts	1.2 p. 2, §4 proof of 1.2 p. 10, §4 finite comparison p. 10	P2A.OrbitAssembly.finite_test	src/P2A/OrbitAssembly.lean	151	primary
+Counting distinct shifts	1.2 p. 2, §4 proof of 1.2 p. 10, §4 finite comparison p. 10	P2A.OrbitAssembly.generation_union	src/P2A/OrbitAssembly.lean	88	primary
+Counting distinct shifts	1.2 p. 2, §4 proof of 1.2 p. 10, §4 finite comparison p. 10	P2A.OrbitAssembly.return_orbit	src/P2A/OrbitAssembly.lean	184	primary
+Counting distinct shifts	1.2 p. 2, §4 proof of 1.2 p. 10, §4 finite comparison p. 10	P2A.OrbitAssembly.test_iff	src/P2A/OrbitAssembly.lean	125	primary
+Counting distinct shifts	1.2 p. 2, §4 proof of 1.2 p. 10, §4 finite comparison p. 10	P2A.OrbitCancellation.count	src/P2A/OrbitCancellation.lean	107	primary
+Counting distinct shifts	1.2 p. 2, §4 proof of 1.2 p. 10, §4 finite comparison p. 10	ScanClient.first	client/Client.lean	12	client
+Return times	1.2 p. 2, §4 proof of 1.2 p. 10	P2A.FinalAssembly.jointOrbit	src/P2A/FinalAssembly.lean	22	primary
+Return times	1.2 p. 2, §4 proof of 1.2 p. 10	P2A.JointOrbit.orbit	src/P2A/JointOrbit.lean	32	primary
+Return times	1.2 p. 2, §4 proof of 1.2 p. 10	P2A.JointOrbit.through_iff	src/P2A/JointOrbit.lean	21	primary
+Return times	1.2 p. 2, §4 proof of 1.2 p. 10	P2A.OrbitAssembly.avoid_iff	src/P2A/OrbitAssembly.lean	74	primary
+Return times	1.2 p. 2, §4 proof of 1.2 p. 10	P2A.OrbitAssembly.criteria	src/P2A/OrbitAssembly.lean	55	primary
+Return times	1.2 p. 2, §4 proof of 1.2 p. 10	P2A.OrbitAssembly.hit	src/P2A/OrbitAssembly.lean	30	primary
+Return times	1.2 p. 2, §4 proof of 1.2 p. 10	P2A.OrbitAssembly.merge	src/P2A/OrbitAssembly.lean	37	primary
+Return times	1.2 p. 2, §4 proof of 1.2 p. 10	P2A.OrbitAssembly.return_orbit	src/P2A/OrbitAssembly.lean	184	primary
+Return times	1.2 p. 2, §4 proof of 1.2 p. 10	P2A.OrbitCancellation.line_criteria	src/P2A/OrbitCancellation.lean	169	primary
+Return times	1.2 p. 2, §4 proof of 1.2 p. 10	P2A.ReturnObstruction.fails_avoid	src/P2A/ReturnObstruction.lean	21	primary
+Return times	1.2 p. 2, §4 proof of 1.2 p. 10	P2A.ReturnObstruction.signed	src/P2A/ReturnObstruction.lean	36	primary
+Temporal growth of the Perron index	1.3 p. 3, §10 proof of 1.3 p. 25	P2A.ChainPeriod.acyclic_tail	src/P2A/ChainPeriod.lean	207	primary
+Temporal growth of the Perron index	1.3 p. 3, §10 proof of 1.3 p. 25	P2A.ChainPeriod.chain_period	src/P2A/ChainPeriod.lean	330	primary
+Temporal growth of the Perron index	1.3 p. 3, §10 proof of 1.3 p. 25	P2A.ChainPeriod.cyclic_tail	src/P2A/ChainPeriod.lean	182	primary
+Temporal growth of the Perron index	1.3 p. 3, §10 proof of 1.3 p. 25	P2A.ChainPeriod.from_counts	src/P2A/ChainPeriod.lean	318	primary
+Temporal growth of the Perron index	1.3 p. 3, §10 proof of 1.3 p. 25	P2A.ChainPeriod.from_layers	src/P2A/ChainPeriod.lean	323	primary
+Temporal growth of the Perron index	1.3 p. 3, §10 proof of 1.3 p. 25	P2A.ChainPeriod.period_at	src/P2A/ChainPeriod.lean	301	primary
+Temporal growth of the Perron index	1.3 p. 3, §10 proof of 1.3 p. 25	P2A.ChainRate.chain_rate	src/P2A/ChainRate.lean	116	primary
+Temporal growth of the Perron index	1.3 p. 3, §10 proof of 1.3 p. 25	P2A.FastRecurrence.actual	src/P2A/FastRecurrence.lean	358	primary
+Temporal growth of the Perron index	1.3 p. 3, §10 proof of 1.3 p. 25	P2A.FastRecurrence.Translation	src/P2A/FastRecurrence.lean	219	primary
+Temporal growth of the Perron index	1.3 p. 3, §10 proof of 1.3 p. 25	P2A.LaterTail.heightEq	src/P2A/LaterTail.lean	228	primary
+Temporal growth of the Perron index	1.3 p. 3, §10 proof of 1.3 p. 25	P2A.LaterTail.indexPeriod	src/P2A/LaterTail.lean	246	primary
+Temporal growth of the Perron index	1.3 p. 3, §10 proof of 1.3 p. 25	P2A.StablePeriodReview.adjacent	src/P2A/StablePeriodReview.lean	123	primary
+Temporal growth of the Perron index	1.3 p. 3, §10 proof of 1.3 p. 25	P2A.StablePeriodReview.adjacentShift	src/P2A/StablePeriodReview.lean	130	primary
+Temporal growth of the Perron index	1.3 p. 3, §10 proof of 1.3 p. 25	P2A.StablePeriodReview.atDepth	src/P2A/StablePeriodReview.lean	31	primary
+Temporal growth of the Perron index	1.3 p. 3, §10 proof of 1.3 p. 25	P2A.StablePeriodReview.atOne	src/P2A/StablePeriodReview.lean	147	primary
+Temporal growth of the Perron index	1.3 p. 3, §10 proof of 1.3 p. 25	P2A.StablePeriodReview.bounded	src/P2A/StablePeriodReview.lean	40	primary
+Temporal growth of the Perron index	1.3 p. 3, §10 proof of 1.3 p. 25	P2A.StablePeriodReview.ceiling	src/P2A/StablePeriodReview.lean	20	primary
+Temporal growth of the Perron index	1.3 p. 3, §10 proof of 1.3 p. 25	P2A.StablePeriodReview.combined	src/P2A/StablePeriodReview.lean	49	primary
+Temporal growth of the Perron index	1.3 p. 3, §10 proof of 1.3 p. 25	P2A.StablePeriodReview.graphLaw	src/P2A/StablePeriodReview.lean	87	primary
+Temporal growth of the Perron index	1.3 p. 3, §10 proof of 1.3 p. 25	P2A.StablePeriodReview.reduceJump	src/P2A/StablePeriodReview.lean	70	primary
+Temporal growth of the Perron index	1.3 p. 3, §10 proof of 1.3 p. 25	P2A.SuffixMaximum.tail	src/P2A/SuffixMaximum.lean	451	primary
+Temporal growth of the Perron index	1.3 p. 3, §10 proof of 1.3 p. 25	P2A.SuffixMaximum.term_zero	src/P2A/SuffixMaximum.lean	439	primary
+Temporal growth of the Perron index	1.3 p. 3, §10 proof of 1.3 p. 25	P2A.TailTranslation.budget_period	src/P2A/TailTranslation.lean	180	primary
+Temporal growth of the Perron index	1.3 p. 3, §10 proof of 1.3 p. 25	P2A.TailTranslation.period	src/P2A/TailTranslation.lean	118	primary
+Temporal growth of the Perron index	1.3 p. 3, §10 proof of 1.3 p. 25	P2A.TailTranslation.stabilizes	src/P2A/TailTranslation.lean	153	primary
+Inverse scan	2.1 p. 4	P2A.Iterate.D	src/P2A/Iterate.lean	193	primary
+Inverse scan	2.1 p. 4	P2A.Iterate.left_bijective	src/P2A/Iterate.lean	40	primary
+Inverse scan	2.1 p. 4	P2A.Iterate.scan_line	src/P2A/Iterate.lean	139	primary
+Inverse scan	2.1 p. 4	P2A.Iterate.scan_ring	src/P2A/Iterate.lean	154	primary
+Paths and marked cycles	2.2 p. 4	P2A.NonresetGrowth.nonreset_growth	src/P2A/NonresetGrowth.lean	119	primary
+Paths and marked cycles	2.2 p. 4	P2A.NonresetGrowth.zero_radius_nonreset	src/P2A/NonresetGrowth.lean	155	primary
+Paths and marked cycles	2.2 p. 4	P2A.PeriodSupport.eventually_trace_pos_iff	src/P2A/PeriodSupport.lean	157	primary
+Paths and marked cycles	2.2 p. 4	P2A.RingGrowth.eventually_collision_pos_iff	src/P2A/RingGrowth.lean	16	primary
+Paths and marked cycles	2.2 p. 4	P2A.RingTrace.cap_and_trace	src/P2A/RingTrace.lean	44	primary
+Paths and marked cycles	2.2 p. 4	P2A.RingTrace.collisions_limsup	src/P2A/RingTrace.lean	73	primary
+Paths and marked cycles	2.2 p. 4	P2A.RingTrace.collisionSeq_width	src/P2A/RingTrace.lean	55	primary
+Paths and marked cycles	2.2 p. 4	P2A.Walks.path_bounds	src/P2A/Walks.lean	175	primary
+Common scale	2.3 p. 5	P2A.RingGrowth.bijective_of_zero	src/P2A/RingGrowth.lean	101	primary
+Common scale	2.3 p. 5	P2A.RingGrowth.finite_bounds	src/P2A/RingGrowth.lean	37	primary
+Common scale	2.3 p. 5	P2A.RingGrowth.loss_growth	src/P2A/RingGrowth.lean	51	primary
+Common scale	2.3 p. 5	P2A.RingGrowth.rho_eq_one	src/P2A/RingGrowth.lean	70	primary
+Common scale	2.3 p. 5	P2A.RingTrace.collisionSeq_zero	src/P2A/RingTrace.lean	53	primary
+Merger layers	2.4 p. 5	P2A.LayerTrace.factor_level	src/P2A/LayerTrace.lean	30	primary
+Merger layers	2.4 p. 5	P2A.LayerTrace.full_product	src/P2A/LayerTrace.lean	65	primary
+Merger layers	2.4 p. 5	P2A.LayerTrace.level_add	src/P2A/LayerTraceCount.lean	49	primary
+Merger layers	2.4 p. 5	P2A.LayerTrace.level_trace	src/P2A/LayerTraceCount.lean	32	primary
+Merger layers	2.4 p. 5	P2A.LayerTrace.P_prod	src/P2A/LayerTrace.lean	58	primary
+Merger layers	2.4 p. 5	P2A.LayerTrace.P_zero	src/P2A/LayerTrace.lean	21	primary
+Merger layers	2.4 p. 5	P2A.LayerTrace.top_add	src/P2A/LayerTraceCount.lean	62	primary
+Merger layers	2.4 p. 5	P2A.Merger.layer_edge	src/P2A/Merger.lean	183	primary
+Merger layers	2.4 p. 5	P2A.Merger.layer_walk	src/P2A/Merger.lean	188	primary
+Defect estimate	3.1 p. 6	P2A.Defect.bad_subset	src/P2A/Defect.lean	130	primary
+Defect estimate	3.1 p. 6	P2A.Defect.centered_bound	src/P2A/Defect.lean	112	primary
+Defect estimate	3.1 p. 6	P2A.Defect.defect_bounds	src/P2A/Defect.lean	100	primary
+Defect estimate	3.1 p. 6	P2A.Defect.deficit_subadditive	src/P2A/Defect.lean	122	primary
+Presentations and recoding	3.2 p. 7, 3.3 p. 7	P2A.AvoidanceRate.avoiding_names	src/P2A/AvoidanceRate.lean	60	primary
+Presentations and recoding	3.2 p. 7, 3.3 p. 7	P2A.DepthRigidity.minimal	src/P2A/DepthRigidity.lean	68	primary
+Presentations and recoding	3.2 p. 7, 3.3 p. 7	P2A.DepthRigidity.presentation	src/P2A/DepthRigidity.lean	31	primary
+Presentations and recoding	3.2 p. 7, 3.3 p. 7	P2A.LabelsClosure.base	src/P2A/LabelsClosure.lean	38	primary
+Presentations and recoding	3.2 p. 7, 3.3 p. 7	P2A.LanguagePresentation.avoidance	src/P2A/LanguagePresentation.lean	297	primary
+Presentations and recoding	3.2 p. 7, 3.3 p. 7	P2A.LanguagePresentation.fibres	src/P2A/LanguagePresentation.lean	344	primary
+Presentations and recoding	3.2 p. 7, 3.3 p. 7	P2A.LanguagePresentation.image_sofic	src/P2A/LanguagePresentation.lean	389	primary
+Presentations and recoding	3.2 p. 7, 3.3 p. 7	P2A.LanguagePresentation.onto	src/P2A/LanguagePresentation.lean	362	primary
+Presentations and recoding	3.2 p. 7, 3.3 p. 7	P2A.LanguagePresentation.preserve	src/P2A/LanguagePresentation.lean	366	primary
+Presentations and recoding	3.2 p. 7, 3.3 p. 7	P2A.LanguagePresentation.radius_formula	src/P2A/LanguagePresentation.lean	235	primary
+Presentations and recoding	3.2 p. 7, 3.3 p. 7	P2A.LanguagePresentation.resolution	src/P2A/LanguagePresentation.lean	185	primary
+Presentations and recoding	3.2 p. 7, 3.3 p. 7	P2A.TransitivePoint.exists_point	src/P2A/TransitivePoint.lean	117	primary
+Presentations and recoding	3.2 p. 7, 3.3 p. 7	P2A.TransitivePoint.sofic	src/P2A/TransitivePoint.lean	156	primary
+Presentations and recoding	3.2 p. 7, 3.3 p. 7	P2A.TransitivePoint.universal	src/P2A/TransitivePoint.lean	162	primary
+Component label shifts	3.3 p. 7, 3.2 p. 7	P2A.LabelsClosure.base	src/P2A/LabelsClosure.lean	38	primary
+Component label shifts	3.3 p. 7, 3.2 p. 7	P2A.LabelsClosure.recoded_sofic	src/P2A/LabelsClosure.lean	80	primary
+Component label shifts	3.3 p. 7, 3.2 p. 7	P2A.LabelsClosure.rigidity	src/P2A/LabelsClosure.lean	98	primary
+Component label shifts	3.3 p. 7, 3.2 p. 7	P2A.LabelsClosure.windows	src/P2A/LabelsClosure.lean	51	primary
+Component label shifts	3.3 p. 7, 3.2 p. 7	P2A.LabelsReview.joint	src/P2A/LabelsReview.lean	28	primary
+Component label shifts	3.3 p. 7, 3.2 p. 7	P2A.LabelsReview.strict_drop	src/P2A/LabelsReview.lean	50	primary
+Spatial tail	4.1 p. 9	P2A.DepthRigidity.input_criterion	src/P2A/DepthRigidity.lean	141	primary
+Spatial tail	4.1 p. 9	P2A.DepthRigidity.input_detect	src/P2A/DepthRigidity.lean	114	primary
+Spatial tail	4.1 p. 9	P2A.DepthRigidity.output_criterion	src/P2A/DepthRigidity.lean	123	primary
+Spatial tail	4.1 p. 9	P2A.DepthRigidity.output_detect	src/P2A/DepthRigidity.lean	107	primary
+Spatial tail	4.1 p. 9	P2A.InternalAmbiguity.aligned	src/P2A/InternalAmbiguity.lean	79	primary
+Spatial tail	4.1 p. 9	P2A.SpatialDetection.converses	src/P2A/SpatialDetection.lean	158	primary
+Spatial tail	4.1 p. 9	P2A.SpatialDetection.critical_of_tail	src/P2A/SpatialDetection.lean	119	primary
+Spatial tail	4.1 p. 9	P2A.SpatialDetection.detect_input	src/P2A/SpatialDetection.lean	59	primary
+Spatial tail	4.1 p. 9	P2A.SpatialDetection.detect_output	src/P2A/SpatialDetection.lean	38	primary
+Spatial tail	4.1 p. 9	P2A.SpatialTailBlocks.exists_tail	src/P2A/SpatialTailBlocks.lean	30	primary
+Spatial tail	4.1 p. 9	P2A.SpatialTailBlocks.joint	src/P2A/SpatialTailBlocks.lean	126	primary
+Spatial tail	4.1 p. 9	P2A.SpatialTailBlocks.languages	src/P2A/SpatialTailBlocks.lean	116	primary
+Spatial tail	4.1 p. 9	P2A.TailLanguage.component_eq	src/P2A/TailLanguage.lean	84	primary
+Equal images	4.2 p. 9	P2A.CriticalImage.both	src/P2A/CriticalImage.lean	141	primary
+Equal images	4.2 p. 9	P2A.CriticalImage.critical_image	src/P2A/CriticalImage.lean	151	primary
+Equal images	4.2 p. 9	P2A.CriticalImage.image_iff	src/P2A/CriticalImage.lean	133	primary
+Equal images	4.2 p. 9	P2A.InternalAmbiguity.witnesses	src/P2A/InternalAmbiguity.lean	109	primary
+Equal images	4.2 p. 9	P2A.SpatialDetection.input_iff	src/P2A/SpatialDetection.lean	192	primary
+Equal images	4.2 p. 9	P2A.SpatialDetection.output_iff	src/P2A/SpatialDetection.lean	175	primary
+Equal images	4.2 p. 9	P2A.SpatialDetection.partner_iff	src/P2A/SpatialDetection.lean	48	primary
+Equal images	4.2 p. 9	P2A.TransitivePoint.universal	src/P2A/TransitivePoint.lean	162	primary
+The two unions	4.3 p. 10	P2A.AmbiguityUnion.line_union	src/P2A/AmbiguityUnion.lean	153	primary
+The two unions	4.3 p. 10	P2A.CriticalUnion.backward	src/P2A/CriticalUnion.lean	171	primary
+The two unions	4.3 p. 10	P2A.CriticalUnion.both	src/P2A/CriticalUnion.lean	180	primary
+The two unions	4.3 p. 10	P2A.CriticalUnion.forward	src/P2A/CriticalUnion.lean	89	primary
+The two unions	4.3 p. 10	P2A.CriticalUnion.points	src/P2A/CriticalUnion.lean	19	primary
+The two unions	4.3 p. 10	P2A.DepthRigidity.output_criterion	src/P2A/DepthRigidity.lean	123	primary
+A source test	5.1 p. 11	P2A.DepthRigidity.positive_test	src/P2A/DepthRigidity.lean	175	primary
+A source test	5.1 p. 11	P2A.DepthRigidity.reset_equivalence	src/P2A/DepthRigidity.lean	160	primary
+A source test	5.1 p. 11	P2A.InternalAmbiguity.aligned	src/P2A/InternalAmbiguity.lean	79	primary
+A source test	5.1 p. 11	P2A.ResetPath.component_words	src/P2A/ResetPath.lean	241	primary
+A source test	5.1 p. 11	P2A.ResetPath.positive_words_iff	src/P2A/ResetPath.lean	252	primary
+A source test	5.1 p. 11	P2A.ResetPath.words_ambiguous	src/P2A/ResetPath.lean	247	primary
+A source test	5.1 p. 11	P2A.TransitivePoint.exists_point	src/P2A/TransitivePoint.lean	117	primary
+Synchronization outside the family	5.2 p. 11, (1) p. 11	P2A.AvoidanceRate.avoiding_names	src/P2A/AvoidanceRate.lean	60	primary
+Synchronization outside the family	5.2 p. 11, (1) p. 11	P2A.LanguagePresentation.avoidance	src/P2A/LanguagePresentation.lean	297	primary
+Synchronization outside the family	5.2 p. 11, (1) p. 11	P2A.ProjectedSource.common	src/P2A/ProjectedSource.lean	66	primary
+Synchronization outside the family	5.2 p. 11, (1) p. 11	P2A.ProjectedSource.moment_rate	src/P2A/ProjectedSource.lean	81	primary
+Synchronization outside the family	5.2 p. 11, (1) p. 11	P2A.SourceAvoidance.count_bound	src/P2A/SourceAvoidance.lean	135	primary
+Synchronization outside the family	5.2 p. 11, (1) p. 11	P2A.SourceAvoidance.moment	src/P2A/SourceAvoidance.lean	193	primary
+Synchronization outside the family	5.2 p. 11, (1) p. 11	P2A.SourceAvoidance.persists	src/P2A/SourceAvoidance.lean	63	primary
+Synchronization outside the family	5.2 p. 11, (1) p. 11	P2A.SourceAvoidance.source	src/P2A/SourceAvoidance.lean	204	primary
+Synchronization outside the family	5.2 p. 11, (1) p. 11	P2A.SourceTail.exp_moment	src/P2A/SourceTail.lean	169	primary
+Synchronization outside the family	5.2 p. 11, (1) p. 11	P2A.SourceTail.observed_cover	src/P2A/SourceTail.lean	77	primary
+Synchronization outside the family	5.2 p. 11, (1) p. 11	P2A.SourceTail.source_tail	src/P2A/SourceTail.lean	209	primary
+A law satisfying the cut estimate	5.3 p. 11, (1) p. 11	P2A.ParryCut.entropy_rate	src/P2A/ParryCut.lean	228	primary
+A law satisfying the cut estimate	5.3 p. 11, (1) p. 11	P2A.ParryCut.source_law	src/P2A/ParryCut.lean	280	primary
+A law satisfying the cut estimate	5.3 p. 11, (1) p. 11	P2A.ParryCut.stationary	src/P2A/ParryCut.lean	20	primary
+A law satisfying the cut estimate	5.3 p. 11, (1) p. 11	P2A.ParryCut.telescope	src/P2A/ParryCut.lean	56	primary
+A law satisfying the cut estimate	5.3 p. 11, (1) p. 11	P2A.ProjectedAge.recoded	src/P2A/ProjectedAge.lean	96	primary
+A law satisfying the cut estimate	5.3 p. 11, (1) p. 11	P2A.ProjectedAge.uniform	src/P2A/ProjectedAge.lean	52	primary
+A law satisfying the cut estimate	5.3 p. 11, (1) p. 11	P2A.ProjectedAge.window	src/P2A/ProjectedAge.lean	82	primary
+A law satisfying the cut estimate	5.3 p. 11, (1) p. 11	P2A.ProjectedParry.identify	src/P2A/ProjectedParry.lean	271	primary
+A law satisfying the cut estimate	5.3 p. 11, (1) p. 11	P2A.ProjectedParry.path_mass	src/P2A/ProjectedParry.lean	116	primary
+A law satisfying the cut estimate	5.3 p. 11, (1) p. 11	P2A.ProjectedParry.projected_law	src/P2A/ProjectedParry.lean	322	primary
+A law satisfying the cut estimate	5.3 p. 11, (1) p. 11	P2A.ProjectedParry.projection	src/P2A/ProjectedParry.lean	166	primary
+A law satisfying the cut estimate	5.3 p. 11, (1) p. 11	P2A.ProjectedParry.scan_law	src/P2A/ProjectedParry.lean	276	primary
+A law satisfying the cut estimate	5.3 p. 11, (1) p. 11	P2A.ProjectedParry.spatial_mass	src/P2A/ProjectedParry.lean	229	primary
+A law satisfying the cut estimate	5.3 p. 11, (1) p. 11	P2A.ProjectedSource.coordinate	src/P2A/ProjectedSource.lean	38	primary
+A law satisfying the cut estimate	5.3 p. 11, (1) p. 11	P2A.ProjectedSource.cut_inputs	src/P2A/ProjectedSource.lean	25	primary
+A law satisfying the cut estimate	5.3 p. 11, (1) p. 11	P2A.ProjectedParry.Process	src/P2A/ProjectedParry.lean	36	support
+Age of a source	5.4 p. 12	P2A.JointAge.early	src/P2A/JointAge.lean	39	primary
+Age of a source	5.4 p. 12	P2A.JointAge.late_regime	src/P2A/JointAge.lean	59	primary
+Age of a source	5.4 p. 12	P2A.JointAge.orbit	src/P2A/JointAge.lean	19	primary
+Age of a source	5.4 p. 12	P2A.OrbitCancellation.line_criteria	src/P2A/OrbitCancellation.lean	169	primary
+Age of a source	5.4 p. 12	P2A.ProjectedAge.recoded	src/P2A/ProjectedAge.lean	96	primary
+Age of a source	5.4 p. 12	P2A.ProjectedAge.threshold	src/P2A/ProjectedAge.lean	27	primary
+Age of a source	5.4 p. 12	P2A.ProjectedAge.uniform	src/P2A/ProjectedAge.lean	52	primary
+Age of a source	5.4 p. 12	P2A.ProjectedAge.window	src/P2A/ProjectedAge.lean	82	primary
+Age of a source	5.4 p. 12	P2A.SourceAge.age	src/P2A/SourceAge.lean	91	primary
+Age of a source	5.4 p. 12	P2A.SourceAge.all_cuts	src/P2A/SourceAge.lean	220	primary
+Age of a source	5.4 p. 12	P2A.SourceAge.late	src/P2A/SourceAge.lean	252	primary
+Age of a source	5.4 p. 12	P2A.SourceAge.orbit_iff	src/P2A/SourceAge.lean	62	primary
+Age of a source	5.4 p. 12	P2A.SourceAge.positive	src/P2A/SourceAge.lean	42	primary
+Age of a source	5.4 p. 12	P2A.SourceAge.simultaneous	src/P2A/SourceAge.lean	239	primary
+Age of a source	5.4 p. 12	P2A.SourceAge.threshold	src/P2A/SourceAge.lean	285	primary
+Age of a source	5.4 p. 12	P2A.SourceAge.zero_age	src/P2A/SourceAge.lean	261	primary
+Age of a source	5.4 p. 12	P2A.SourceAvoidance.moment	src/P2A/SourceAvoidance.lean	193	primary
+Age of a source	5.4 p. 12	P2A.SourceAvoidance.source	src/P2A/SourceAvoidance.lean	204	primary
+Age of a source	5.4 p. 12	P2A.SourceAge.NoReturn	src/P2A/SourceAge.lean	35	support
+Age of a source	5.4 p. 12	P2A.CriticalImage.outputs	src/P2A/CriticalImage.lean	89	support
+Age of a source	5.4 p. 12	P2A.CriticalUnion.family	src/P2A/CriticalUnion.lean	29	support
+Delayed comparison	7.1 p. 14	P2A.DelayAssembly.component_laws	src/P2A/DelayAssembly.lean	83	primary
+Delayed comparison	7.1 p. 14	P2A.DelayAssembly.delay	src/P2A/DelayAssembly.lean	111	primary
+Delayed comparison	7.1 p. 14	P2A.DelayAssembly.operator_laws	src/P2A/DelayAssembly.lean	36	primary
+Critical lifts	7.2 p. 15	P2A.CriticalLift.critical_lift	src/P2A/CriticalLift.lean	224	primary
+Critical lifts	7.2 p. 15	P2A.CriticalLift.critical_terminal	src/P2A/CriticalLift.lean	199	primary
+Critical lifts	7.2 p. 15	P2A.CriticalLift.every_source	src/P2A/CriticalLift.lean	216	primary
+Critical lifts	7.2 p. 15	P2A.CriticalLift.separate	src/P2A/CriticalLift.lean	212	primary
+Critical lifts	7.2 p. 15	P2A.CriticalLift.TerminalOver	src/P2A/CriticalLift.lean	168	support
+Intervals and divisibility	7.3 p. 16	P2A.ConvexClient.convex	src/P2A/ConvexClient.lean	58	primary
+Intervals and divisibility	7.3 p. 16	P2A.ConvexReview.compatible	src/P2A/ConvexReview.lean	76	primary
+Intervals and divisibility	7.3 p. 16	P2A.ConvexReview.endpoints	src/P2A/ConvexReview.lean	106	primary
+Intervals and divisibility	7.3 p. 16	P2A.ConvexReview.factors	src/P2A/ConvexReview.lean	39	primary
+Intervals and divisibility	7.3 p. 16	P2A.ConvexReview.firstFactors	src/P2A/ConvexReview.lean	47	primary
+Intervals and divisibility	7.3 p. 16	P2A.ConvexReview.interval	src/P2A/ConvexReview.lean	25	primary
+Intervals and divisibility	7.3 p. 16	P2A.ConvexReview.terminal	src/P2A/ConvexReview.lean	86	primary
+Intervals and divisibility	7.3 p. 16	P2A.ConvexReview.whole	src/P2A/ConvexReview.lean	96	primary
+Intervals and divisibility	7.3 p. 16	P2A.CriticalSequence.bounds	src/P2A/CriticalSequence.lean	79	primary
+Intervals and divisibility	7.3 p. 16	P2A.CriticalSequence.count	src/P2A/CriticalSequence.lean	30	primary
+Intervals and divisibility	7.3 p. 16	P2A.IntervalLift.first_row	src/P2A/IntervalLift.lean	223	primary
+Height on an interval	7.4 p. 17, 1.3 p. 3	P2A.ChainRate.chain_rate	src/P2A/ChainRate.lean	116	primary
+Height on an interval	7.4 p. 17, 1.3 p. 3	P2A.ChainRate.interval_max	src/P2A/ChainRate.lean	44	primary
+Height on an interval	7.4 p. 17, 1.3 p. 3	P2A.IntervalChains.retained_iff	src/P2A/IntervalChains.lean	68	primary
+Height on an interval	7.4 p. 17, 1.3 p. 3	P2A.IntervalChains.transport	src/P2A/IntervalChains.lean	30	primary
+Height on an interval	7.4 p. 17, 1.3 p. 3	P2A.JordanGap.actual	src/P2A/JordanGap.lean	44	primary
+Height on an interval	7.4 p. 17, 1.3 p. 3	P2A.JordanGap.rate	src/P2A/JordanGap.lean	78	primary
+Height on an interval	7.4 p. 17, 1.3 p. 3	P2A.JordanHeight.actual	src/P2A/JordanHeight.lean	647	primary
+Height on an interval	7.4 p. 17, 1.3 p. 3	P2A.JordanHeight.blocks	src/P2A/JordanHeight.lean	600	primary
+Height on an interval	7.4 p. 17, 1.3 p. 3	P2A.JordanHeight.lower	src/P2A/JordanHeight.lean	573	primary
+Height on an interval	7.4 p. 17, 1.3 p. 3	P2A.JordanHeight.upper	src/P2A/JordanHeight.lean	293	primary
+Height on an interval	7.4 p. 17, 1.3 p. 3	P2A.LiftChains.attains_iff_walk	src/P2A/LiftChains.lean	276	primary
+Height on an interval	7.4 p. 17, 1.3 p. 3	P2A.LiftChains.exact_maximum	src/P2A/LiftChains.lean	289	primary
+Height on an interval	7.4 p. 17, 1.3 p. 3	P2A.NonresetGrowth.nonreset_growth	src/P2A/NonresetGrowth.lean	119	primary
+Height on an interval	7.4 p. 17, 1.3 p. 3	P2A.NonresetOrder.fraction	src/P2A/NonresetOrder.lean	19	primary
+Height on an interval	7.4 p. 17, 1.3 p. 3	P2A.NonresetOrder.full_radius	src/P2A/NonresetOrder.lean	113	primary
+Height on an interval	7.4 p. 17, 1.3 p. 3	P2A.NonresetOrder.le_one	src/P2A/NonresetOrder.lean	101	primary
+Height on an interval	7.4 p. 17, 1.3 p. 3	P2A.NonresetOrder.literal	src/P2A/NonresetOrder.lean	78	primary
+Height on an interval	7.4 p. 17, 1.3 p. 3	P2A.NonresetOrder.machine_order	src/P2A/NonresetOrder.lean	25	primary
+Height on an interval	7.4 p. 17, 1.3 p. 3	P2A.NonresetOrder.stack	src/P2A/NonresetOrder.lean	90	primary
+Height on an interval	7.4 p. 17, 1.3 p. 3	P2A.WalkGrowth.height_pos	src/P2A/WalkGrowth.lean	270	primary
+Height on an interval	7.4 p. 17, 1.3 p. 3	P2A.WalkGrowth.lower	src/P2A/WalkGrowth.lean	472	primary
+Height on an interval	7.4 p. 17, 1.3 p. 3	P2A.WalkGrowth.upper	src/P2A/WalkGrowth.lean	260	primary
+Collision additivity	8.1 p. 18	P2A.PeripheralBlocks.block	src/P2A/PeripheralBlocks.lean	215	primary
+Collision additivity	8.1 p. 18	P2A.PeripheralBlocks.smaller	src/P2A/PeripheralBlocks.lean	243	primary
+Collision additivity	8.1 p. 18	P2A.PeripheralBlocks.uniform	src/P2A/PeripheralBlocks.lean	231	primary
+Collision additivity	8.1 p. 18	P2A.PowerCClosure.peripheral_data	src/P2A/PowerCClosure.lean	38	primary
+Collision additivity	8.1 p. 18	P2A.SamplePeriods.offending_layer	src/P2A/SamplePeriods.lean	34	primary
+Collision additivity	8.1 p. 18	P2A.SamplePeriods.sample_iff_matched	src/P2A/SamplePeriods.lean	16	primary
+Collision additivity	8.1 p. 18	P2A.StableTypes.match_types	src/P2A/StableTypes.lean	137	primary
+Collision additivity	8.1 p. 18	P2A.UniformPeriods.errors	src/P2A/UniformPeriods.lean	355	primary
+Collision additivity	8.1 p. 18	P2A.UniformPeriods.first_dvd	src/P2A/UniformPeriods.lean	53	primary
+Collision additivity	8.1 p. 18	P2A.UniformPeriods.forward	src/P2A/UniformPeriods.lean	315	primary
+Collision additivity	8.1 p. 18	P2A.UniformPeriods.of_blocks	src/P2A/UniformPeriods.lean	233	primary
+Collision additivity	8.1 p. 18	P2A.UniformPeriods.reverse	src/P2A/UniformPeriods.lean	325	primary
+Collision additivity	8.1 p. 18	P2A.UniformPeriods.uniform_iff	src/P2A/UniformPeriods.lean	374	primary
+Collision additivity	8.1 p. 18	P2A.UniformPeriods.unique_row	src/P2A/UniformPeriods.lean	140	primary
+Sampling identity	8.2 p. 19	P2A.Scalar.powerIdentity	src/P2A/Scalar.lean	20	primary
+Sampling identity	8.2 p. 19	P2A.Scalar.powerLowerBound	src/P2A/Scalar.lean	59	primary
+Sampled deficit	8.3 p. 19	P2A.Deficit.powerG	src/P2A/Deficit.lean	109	primary
+Sampled deficit	8.3 p. 19	P2A.Deficit.powerG_isLittleO	src/P2A/Deficit.lean	139	primary
+Sampled deficit	8.3 p. 19	P2A.Deficit.powerG_signed_isLittleO	src/P2A/Deficit.lean	153	primary
+Sampled deficit	8.3 p. 19	P2A.Deficit.sampled_nonneg	src/P2A/Deficit.lean	102	primary
+Sampled collisions	8.4 p. 19	P2A.PowerCClosure.peripheral_data	src/P2A/PowerCClosure.lean	38	primary
+Sampled collisions	8.4 p. 19	P2A.PowerCClosure.powerC	src/P2A/PowerCClosure.lean	25	primary
+Sampled collisions	8.4 p. 19	P2A.PowerCClosure.sample_iff_through	src/P2A/PowerCClosure.lean	96	primary
+Sampled collisions	8.4 p. 19	P2A.SamplePeriods.offending_layer	src/P2A/SamplePeriods.lean	34	primary
+Sampled collisions	8.4 p. 19	P2A.SamplePeriods.sample_iff_matched	src/P2A/SamplePeriods.lean	16	primary
+Sampled fiber counts	8.5 p. 19	P2A.BinTransfer.transfer	src/P2A/BinTransfer.lean	158	primary
+Sampled fiber counts	8.5 p. 19	P2A.Deficit.powerG_isLittleO	src/P2A/Deficit.lean	139	primary
+Sampled fiber counts	8.5 p. 19	P2A.JointAssembly.powerBins	src/P2A/JointAssembly.lean	216	primary
+Sampled fiber counts	8.5 p. 19	P2A.JointAssembly.sampled_joint	src/P2A/JointAssembly.lean	204	primary
+Sampled fiber counts	8.5 p. 19	P2A.JointTransfer.statistic_bigO	src/P2A/JointTransfer.lean	128	primary
+Sampled fiber counts	8.5 p. 19	P2A.JointTransfer.uniform_iff	src/P2A/JointTransfer.lean	198	primary
+Sampled fiber counts	8.5 p. 19	P2A.PowerCClosure.powerC	src/P2A/PowerCClosure.lean	25	primary
+Sampled fiber counts	8.5 p. 19	P2A.ReturnObstruction.bounded	src/P2A/ReturnObstruction.lean	44	primary
+Sampled fiber counts	8.5 p. 19	P2A.ReturnObstruction.fails_avoid	src/P2A/ReturnObstruction.lean	21	primary
+Sampled fiber counts	8.5 p. 19	P2A.ReturnObstruction.fails_both	src/P2A/ReturnObstruction.lean	26	primary
+Sampled fiber counts	8.5 p. 19	P2A.ReturnObstruction.signed	src/P2A/ReturnObstruction.lean	36	primary
+Sampled fiber counts	8.5 p. 19	P2A.RingReturnLower.return_lower	src/P2A/RingReturnLower.lean	535	primary
+Sampled fiber counts	8.5 p. 19	P2A.SampleReview.as_samples	src/P2A/SampleReview.lean	53	primary
+Sampled fiber counts	8.5 p. 19	P2A.SampleReview.cover	src/P2A/SampleReview.lean	58	primary
+Sampled fiber counts	8.5 p. 19	P2A.SampleReview.deficit_pos	src/P2A/SampleReview.lean	45	primary
+Sampled fiber counts	8.5 p. 19	P2A.SampleReview.horizon	src/P2A/SampleReview.lean	64	primary
+Sampled fiber counts	8.5 p. 19	P2A.SampleReview.rates	src/P2A/SampleReview.lean	79	primary
+Changing the unit of time	8.6 p. 20	P2A.CollisionPowers.power_iff	src/P2A/CollisionPowers.lean	90	primary
+Changing the unit of time	8.6 p. 20	P2A.CollisionPowers.sampling_iff	src/P2A/CollisionPowers.lean	58	primary
+Changing the unit of time	8.6 p. 20	P2A.DeficitPowers.joint_power_iff	src/P2A/DeficitPowers.lean	114	primary
+Changing the unit of time	8.6 p. 20	P2A.DeficitPowers.joint_sampling_iff	src/P2A/DeficitPowers.lean	121	primary
+Changing the unit of time	8.6 p. 20	P2A.DeficitPowers.power_iff	src/P2A/DeficitPowers.lean	99	primary
+Changing the unit of time	8.6 p. 20	P2A.DeficitPowers.sampling_iff	src/P2A/DeficitPowers.lean	75	primary
+Changing the unit of time	8.6 p. 20	P2A.SampleReview.all_iff	src/P2A/SampleReview.lean	24	primary
+Changing the unit of time	8.6 p. 20	P2A.SampleReview.equivalences	src/P2A/SampleReview.lean	32	primary
+Changing the unit of time	8.6 p. 20	P2A.SampleReview.separate	src/P2A/SampleReview.lean	98	primary
+Changing the unit of time	8.6 p. 20	P2A.SampleReview.unit_time	src/P2A/SampleReview.lean	92	primary
+The gap law	9.1 p. 20	P2A.GapTransport.attained	src/P2A/GapTransport.lean	147	primary
+The gap law	9.1 p. 20	P2A.GapTransport.gap_law	src/P2A/GapTransport.lean	133	primary
+The gap law	9.1 p. 20	P2A.JordanGap.add	src/P2A/JordanGap.lean	212	primary
+The gap law	9.1 p. 20	P2A.JordanGap.all_depths	src/P2A/JordanGap.lean	287	primary
+The gap law	9.1 p. 20	P2A.JordanGap.diagonal_iff	src/P2A/JordanGap.lean	98	primary
+The gap law	9.1 p. 20	P2A.JordanGap.gap_law	src/P2A/JordanGap.lean	198	primary
+The gap law	9.1 p. 20	P2A.JordanGap.horizon	src/P2A/JordanGap.lean	257	primary
+The gap law	9.1 p. 20	P2A.JordanGap.least	src/P2A/JordanGap.lean	233	primary
+The gap law	9.1 p. 20	P2A.JordanGap.literal	src/P2A/JordanGap.lean	35	primary
+The gap law	9.1 p. 20	P2A.JordanGap.literal_iff	src/P2A/JordanGap.lean	108	primary
+The gap law	9.1 p. 20	P2A.JordanGap.literal_law	src/P2A/JordanGap.lean	268	primary
+The gap law	9.1 p. 20	P2A.JordanGap.no_gap	src/P2A/JordanGap.lean	243	primary
+The gap law	9.1 p. 20	P2A.JordanGap.place	src/P2A/JordanGap.lean	205	primary
+The gap law	9.1 p. 20	P2A.JordanHeight.actual	src/P2A/JordanHeight.lean	647	primary
+The gap law	9.1 p. 20	P2A.SampleHeight.atDepth	src/P2A/SampleHeight.lean	85	primary
+The gap law	9.1 p. 20	P2A.SampleHeight.counts	src/P2A/SampleHeight.lean	25	primary
+The gap law	9.1 p. 20	P2A.SampleHeight.horizon	src/P2A/SampleHeight.lean	40	primary
+The gap law	9.1 p. 20	P2A.SampleHeight.identify	src/P2A/SampleHeight.lean	70	primary
+The gap law	9.1 p. 20	P2A.SampleHeight.layers	src/P2A/SampleHeight.lean	29	primary
+The gap law	9.1 p. 20	P2A.SampleHeight.recover	src/P2A/SampleHeight.lean	44	primary
+The gap law	9.1 p. 20	P2A.SampleHeight.transport	src/P2A/SampleHeight.lean	33	primary
+One type from collisions	9.2 p. 20	P2A.JordanGap.all_depths	src/P2A/JordanGap.lean	287	primary
+One type from collisions	9.2 p. 20	P2A.JordanGap.collision_law	src/P2A/JordanGap.lean	313	primary
+One type from collisions	9.2 p. 20	P2A.JordanGap.collision_layers	src/P2A/JordanGap.lean	309	primary
+One type from collisions	9.2 p. 20	P2A.JordanGap.from_collision	src/P2A/JordanGap.lean	317	primary
+One type from collisions	9.2 p. 20	P2A.SingleGap.add_gap	src/P2A/SingleGap.lean	144	primary
+One type from collisions	9.2 p. 20	P2A.SingleGap.dichotomy	src/P2A/SingleGap.lean	118	primary
+One type from collisions	9.2 p. 20	P2A.StableCycle.one_type	src/P2A/StableCycle.lean	435	primary
+Identification of types	9.3 p. 21	P2A.StableCounts.bound_iff	src/P2A/StableCounts.lean	73	primary
+Identification of types	9.3 p. 21	P2A.StableCounts.from_sequence	src/P2A/StableCounts.lean	89	primary
+Identification of types	9.3 p. 21	P2A.StableTypes.card_eq	src/P2A/StableTypes.lean	92	primary
+Identification of types	9.3 p. 21	P2A.StableTypes.of_tail	src/P2A/StableTypes.lean	161	primary
+Identification of types	9.3 p. 21	P2A.StableTypes.stable_types	src/P2A/StableTypes.lean	168	primary
+Identification of types	9.3 p. 21	P2A.TailThreshold.type_unique	src/P2A/TailThreshold.lean	109	primary
+Identification of types	9.3 p. 21	P2A.StableCycle.Flat	src/P2A/StableCycle.lean	27	support
+Position of a link	9.4 p. 21	P2A.StableCounts.FirstTail	src/P2A/StableCounts.lean	17	primary
+Position of a link	9.4 p. 21	P2A.StableTypes.of_tail	src/P2A/StableTypes.lean	161	primary
+Position of a link	9.4 p. 21	P2A.TailThreshold.independent	src/P2A/TailThreshold.lean	182	primary
+Position of a link	9.4 p. 21	P2A.TailThreshold.links	src/P2A/TailThreshold.lean	60	primary
+Position of a link	9.4 p. 21	P2A.TailThreshold.shifted	src/P2A/TailThreshold.lean	201	primary
+Position of a link	9.4 p. 21	P2A.TailThreshold.specified	src/P2A/TailThreshold.lean	157	primary
+Position of a link	9.4 p. 21	P2A.TailThreshold.type_unique	src/P2A/TailThreshold.lean	109	primary
+Position of a link	9.4 p. 21	P2A.TypeLinks.independent	src/P2A/TypeLinks.lean	316	primary
+Position of a link	9.4 p. 21	P2A.TypeLinks.link_test	src/P2A/TypeLinks.lean	273	primary
+Position of a link	9.4 p. 21	P2A.TypeLinks.links	src/P2A/TypeLinks.lean	293	primary
+Stable visits	9.5 p. 22	P2A.BudgetWalk.global_spec	src/P2A/BudgetWalk.lean	109	primary
+Stable visits	9.5 p. 22	P2A.PositionWalk.maximum	src/P2A/PositionWalk.lean	210	primary
+Stable visits	9.5 p. 22	P2A.PositionWalk.pairwise	src/P2A/PositionWalk.lean	254	primary
+Stable visits	9.5 p. 22	P2A.StableBudget.height_bounds	src/P2A/StableBudget.lean	215	primary
+Stable visits	9.5 p. 22	P2A.StableBudget.maximum_eq	src/P2A/StableBudget.lean	209	primary
+Stable visits	9.5 p. 22	P2A.StableBudget.of_presentation	src/P2A/StableBudget.lean	304	primary
+Stable visits	9.5 p. 22	P2A.StableCycle.adds	src/P2A/StableCycle.lean	130	primary
+Stable visits	9.5 p. 22	P2A.StableCycle.budget	src/P2A/StableCycle.lean	160	primary
+Stable visits	9.5 p. 22	P2A.StableCycle.later_budget	src/P2A/StableCycle.lean	168	primary
+Stable visits	9.5 p. 22	P2A.StableCycle.presents	src/P2A/StableCycle.lean	119	primary
+Stable visits	9.5 p. 22	P2A.StableCycle.ranked	src/P2A/StableCycle.lean	156	primary
+Stable visits	9.5 p. 22	P2A.StableCycle.strict	src/P2A/StableCycle.lean	149	primary
+Stable visits	9.5 p. 22	P2A.StableLinkOrder.chain_iff	src/P2A/StableLinkOrder.lean	230	primary
+Stable visits	9.5 p. 22	P2A.StableLinkOrder.link_add	src/P2A/StableLinkOrder.lean	60	primary
+Stable visits	9.5 p. 22	P2A.StableLinkOrder.recover	src/P2A/StableLinkOrder.lean	282	primary
+Stable visits	9.5 p. 22	P2A.StableLinkOrder.zero_irrefl	src/P2A/StableLinkOrder.lean	74	primary
+Stable visits	9.5 p. 22	P2A.StableLinkOrder.zero_trans	src/P2A/StableLinkOrder.lean	78	primary
+Stable visits	9.5 p. 22	P2A.StablePeriodReview.atDepth	src/P2A/StablePeriodReview.lean	31	primary
+Stable visits	9.5 p. 22	P2A.StablePeriodReview.atOne	src/P2A/StablePeriodReview.lean	147	primary
+Stable visits	9.5 p. 22	P2A.StableRemainder.budget_bounds	src/P2A/StableRemainder.lean	185	primary
+Stable visits	9.5 p. 22	P2A.TailThreshold.shifted	src/P2A/TailThreshold.lean	201	primary
+Stable visits	9.5 p. 22	P2A.TailThreshold.specified	src/P2A/TailThreshold.lean	157	primary
+Stable visits	9.5 p. 22	P2A.PositionWalk.StrictZero	src/P2A/PositionWalk.lean	152	support
+Stable visits	9.5 p. 22	P2A.PositionWalk.rank	src/P2A/PositionWalk.lean	165	support
+Stable visits	9.5 p. 22	P2A.PositionWalk.ranked	src/P2A/PositionWalk.lean	173	support
+Stable visits	9.5 p. 22	P2A.BudgetWalk.Ranked	src/P2A/BudgetWalk.lean	29	support
+Slope	9.6 p. 22	P2A.BudgetWalk.global_spec	src/P2A/BudgetWalk.lean	109	primary
+Slope	9.6 p. 22	P2A.ChainRate.chain_rate	src/P2A/ChainRate.lean	116	primary
+Slope	9.6 p. 22	P2A.CycleRemoval.lower	src/P2A/CycleRemoval.lean	237	primary
+Slope	9.6 p. 22	P2A.CycleRemoval.stabilizes	src/P2A/CycleRemoval.lean	184	primary
+Slope	9.6 p. 22	P2A.CycleRemoval.upper	src/P2A/CycleRemoval.lean	218	primary
+Slope	9.6 p. 22	P2A.OptimalCycle.closed_rate	src/P2A/OptimalCycle.lean	92	primary
+Slope	9.6 p. 22	P2A.OptimalCycle.cyclic	src/P2A/OptimalCycle.lean	176	primary
+Slope	9.6 p. 22	P2A.OptimalCycle.select_cycle	src/P2A/OptimalCycle.lean	20	primary
+Slope	9.6 p. 22	P2A.OptimalCycle.slope	src/P2A/OptimalCycle.lean	159	primary
+Slope	9.6 p. 22	P2A.StableCycle.cardinality	src/P2A/StableCycle.lean	51	primary
+Slope	9.6 p. 22	P2A.StableCycle.cases_at	src/P2A/StableCycle.lean	311	primary
+Slope	9.6 p. 22	P2A.StableCycle.classification	src/P2A/StableCycle.lean	319	primary
+Slope	9.6 p. 22	P2A.StableCycle.constant_height	src/P2A/StableCycle.lean	187	primary
+Slope	9.6 p. 22	P2A.StableCycle.cyclic	src/P2A/StableCycle.lean	211	primary
+Slope	9.6 p. 22	P2A.StableCycle.infimum	src/P2A/StableCycle.lean	265	primary
+Slope	9.6 p. 22	P2A.StableCycle.minimum_mean	src/P2A/StableCycle.lean	221	primary
+Slope	9.6 p. 22	P2A.StablePeriodReview.graphLaw	src/P2A/StablePeriodReview.lean	87	primary
+Immediate stability	9.7 p. 22	P2A.JordanGap.collision_budget	src/P2A/JordanGap.lean	359	primary
+Immediate stability	9.7 p. 22	P2A.JordanGap.label_exists	src/P2A/JordanGap.lean	396	primary
+Immediate stability	9.7 p. 22	P2A.JordanGap.one_type	src/P2A/JordanGap.lean	370	primary
+Immediate stability	9.7 p. 22	P2A.PowerCClosure.peripheral_data	src/P2A/PowerCClosure.lean	38	primary
+Immediate stability	9.7 p. 22	P2A.SingleGap.counts	src/P2A/SingleGap.lean	33	primary
+Immediate stability	9.7 p. 22	P2A.StableCycle.collision_flat	src/P2A/StableCycle.lean	341	primary
+Immediate stability	9.7 p. 22	P2A.StableCycle.exact_budget	src/P2A/StableCycle.lean	357	primary
+Immediate stability	9.7 p. 22	P2A.StableCycle.gap_cost	src/P2A/StableCycle.lean	419	primary
+Immediate stability	9.7 p. 22	P2A.StableCycle.gap_link	src/P2A/StableCycle.lean	382	primary
+Immediate stability	9.7 p. 22	P2A.StableCycle.one_type	src/P2A/StableCycle.lean	435	primary
+Suffix projection	10.1 p. 23	P2A.SuffixReach.suffix	src/P2A/SuffixReach.lean	92	primary
+Exact tail formula	10.2 p. 23	P2A.LaterTail.atCut	src/P2A/LaterTail.lean	205	primary
+Exact tail formula	10.2 p. 23	P2A.LaterTail.atOffset	src/P2A/LaterTail.lean	42	primary
+Exact tail formula	10.2 p. 23	P2A.LaterTail.atOne	src/P2A/LaterTail.lean	212	primary
+Exact tail formula	10.2 p. 23	P2A.LaterTail.exactTail	src/P2A/LaterTail.lean	195	primary
+Exact tail formula	10.2 p. 23	P2A.LaterTail.indexTail	src/P2A/LaterTail.lean	237	primary
+Exact tail formula	10.2 p. 23	P2A.LaterTail.lower	src/P2A/LaterTail.lean	189	primary
+Exact tail formula	10.2 p. 23	P2A.LaterTail.noSuffix	src/P2A/LaterTail.lean	31	primary
+Exact tail formula	10.2 p. 23	P2A.LaterTail.upper	src/P2A/LaterTail.lean	130	primary
+Exact tail formula	10.2 p. 23	P2A.StableCycle.cover	src/P2A/StableCycle.lean	80	primary
+Exact tail formula	10.2 p. 23	P2A.StableCycle.order	src/P2A/StableCycle.lean	108	primary
+Exact tail formula	10.2 p. 23	P2A.StableCycle.presents	src/P2A/StableCycle.lean	119	primary
+Exact tail formula	10.2 p. 23	P2A.StablePeriodReview.adjacent	src/P2A/StablePeriodReview.lean	123	primary
+Exact tail formula	10.2 p. 23	P2A.StablePeriodReview.adjacentShift	src/P2A/StablePeriodReview.lean	130	primary
+Exact tail formula	10.2 p. 23	P2A.StablePeriodReview.atDepth	src/P2A/StablePeriodReview.lean	31	primary
+Exact tail formula	10.2 p. 23	P2A.StablePeriodReview.atOne	src/P2A/StablePeriodReview.lean	147	primary
+Exact tail formula	10.2 p. 23	P2A.StableRemainder.bounds	src/P2A/StableRemainder.lean	173	primary
+Exact tail formula	10.2 p. 23	P2A.SuffixMaximum.least	src/P2A/SuffixMaximum.lean	50	primary
+Exact tail formula	10.2 p. 23	P2A.SuffixMaximum.lower	src/P2A/SuffixMaximum.lean	424	primary
+Exact tail formula	10.2 p. 23	P2A.SuffixMaximum.tail	src/P2A/SuffixMaximum.lean	451	primary
+Exact tail formula	10.2 p. 23	P2A.SuffixMaximum.upper	src/P2A/SuffixMaximum.lean	368	primary
+Exact tail formula	10.2 p. 23	P2A.SuffixReach.suffix	src/P2A/SuffixReach.lean	92	primary
+Exact tail formula	10.2 p. 23	P2A.StableCycle.Flat	src/P2A/StableCycle.lean	27	support
+Endpoint growth	10.3 p. 24	P2A.BudgetWalk.end_spec	src/P2A/BudgetWalk.lean	93	primary
+Endpoint growth	10.3 p. 24	P2A.ChainPeriod.attainment	src/P2A/ChainPeriod.lean	136	primary
+Endpoint growth	10.3 p. 24	P2A.ChainPeriod.choose_rate	src/P2A/ChainPeriod.lean	118	primary
+Endpoint growth	10.3 p. 24	P2A.ChainPeriod.compare_cycles	src/P2A/ChainPeriod.lean	126	primary
+Endpoint growth	10.3 p. 24	P2A.ChainPeriod.endpoint_bounds	src/P2A/ChainPeriod.lean	147	primary
+Endpoint growth	10.3 p. 24	P2A.ChainPeriod.reduced_cycle	src/P2A/ChainPeriod.lean	140	primary
+Endpoint growth	10.3 p. 24	P2A.CycleRemoval.copies	src/P2A/CycleRemoval.lean	226	primary
+Endpoint growth	10.3 p. 24	P2A.CycleRemoval.cut	src/P2A/CycleRemoval.lean	64	primary
+Endpoint growth	10.3 p. 24	P2A.CycleRemoval.remove	src/P2A/CycleRemoval.lean	128	primary
+Endpoint growth	10.3 p. 24	P2A.CycleRemoval.walk_bound	src/P2A/CycleRemoval.lean	202	primary
+Endpoint growth	10.3 p. 24	P2A.EndpointRates.bounded	src/P2A/EndpointRates.lean	99	primary
+Endpoint growth	10.3 p. 24	P2A.EndpointRates.slow_rates	src/P2A/EndpointRates.lean	181	primary
+Endpoint growth	10.3 p. 24	P2A.EndpointRates.uniform_lower	src/P2A/EndpointRates.lean	83	primary
+Endpoint growth	10.3 p. 24	P2A.StableCycle.endpoint_inputs	src/P2A/StableCycle.lean	282	primary
+Endpoint growth	10.3 p. 24	P2A.PositionWalk.free	src/P2A/PositionWalk.lean	147	support
+Endpoint growth	10.3 p. 24	P2A.PositionWalk.rank	src/P2A/PositionWalk.lean	165	support
+Endpoint growth	10.3 p. 24	P2A.PositionWalk.ranked	src/P2A/PositionWalk.lean	173	support
+Endpoint growth	10.3 p. 24	P2A.PositionWalk.StrictZero	src/P2A/PositionWalk.lean	152	support
+Endpoint growth	10.3 p. 24	P2A.BudgetWalk.Ranked	src/P2A/BudgetWalk.lean	29	support
+Endpoint growth	10.3 p. 24	P2A.CycleRemoval.Simple	src/P2A/CycleRemoval.lean	86	support
+Endpoint growth	10.3 p. 24	P2A.ChainPeriod.Optimum	src/P2A/ChainPeriod.lean	112	support
+Endpoint growth	10.3 p. 24	P2A.EndpointRates.fastSet	src/P2A/EndpointRates.lean	25	support
+Common translation	10.4 p. 24	P2A.BudgetWalk.recurrence	src/P2A/BudgetWalk.lean	157	primary
+Common translation	10.4 p. 24	P2A.ChainPeriod.reduced_cycle	src/P2A/ChainPeriod.lean	140	primary
+Common translation	10.4 p. 24	P2A.ChainPeriod.shift_for	src/P2A/ChainPeriod.lean	168	primary
+Common translation	10.4 p. 24	P2A.ChainPeriod.wins	src/P2A/ChainPeriod.lean	156	primary
+Common translation	10.4 p. 24	P2A.EndpointRates.finite_width	src/P2A/EndpointRates.lean	189	primary
+Common translation	10.4 p. 24	P2A.EndpointRates.translation	src/P2A/EndpointRates.lean	200	primary
+Common translation	10.4 p. 24	P2A.FastRecurrence.actual	src/P2A/FastRecurrence.lean	358	primary
+Common translation	10.4 p. 24	P2A.FastRecurrence.divides	src/P2A/FastRecurrence.lean	203	primary
+Common translation	10.4 p. 24	P2A.FastRecurrence.dominance	src/P2A/FastRecurrence.lean	327	primary
+Common translation	10.4 p. 24	P2A.FastRecurrence.periodic	src/P2A/FastRecurrence.lean	134	primary
+Common translation	10.4 p. 24	P2A.StableCycle.endpoint_translation	src/P2A/StableCycle.lean	295	primary
+Common translation	10.4 p. 24	P2A.PositionWalk.free	src/P2A/PositionWalk.lean	147	support
+Common translation	10.4 p. 24	P2A.PositionWalk.rank	src/P2A/PositionWalk.lean	165	support
+Common translation	10.4 p. 24	P2A.PositionWalk.ranked	src/P2A/PositionWalk.lean	173	support
+Common translation	10.4 p. 24	P2A.PositionWalk.StrictZero	src/P2A/PositionWalk.lean	152	support
+Common translation	10.4 p. 24	P2A.BudgetWalk.Ranked	src/P2A/BudgetWalk.lean	29	support
+Common translation	10.4 p. 24	P2A.CycleRemoval.Simple	src/P2A/CycleRemoval.lean	86	support
+Common translation	10.4 p. 24	P2A.ChainPeriod.Optimum	src/P2A/ChainPeriod.lean	112	support
+Common translation	10.4 p. 24	P2A.EndpointRates.fastSet	src/P2A/EndpointRates.lean	25	support
